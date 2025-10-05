@@ -746,7 +746,7 @@ If this project helped you, please consider giving it a ⭐!
 
 <div align="center">
 
-**Made with ❤️ for GenTech Thales Hackathon 2025**
+**Made for GenTech Thales Hackathon 2025**
 
 [⬆ Back to Top](#-deepfake-detection-system)
 
